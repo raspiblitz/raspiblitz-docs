@@ -9,7 +9,7 @@ If you have the Nix package manager installed you can use the included flake fil
 
 ### Installation
 
-Make yure to have yarn installed - for example with `npm install --global yarn`
+Use Node.js 20.x or 22 and newer, along with Yarn Classic. You can install Yarn with `npm install --global yarn`.
 
 ```
 $ yarn
