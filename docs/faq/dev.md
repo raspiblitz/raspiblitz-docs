@@ -2,6 +2,10 @@
 
 These are FAQ and notes for developers only - if you are just operating a RaspiBlitz you can skip these. 
 
+### Build a Raspberry Pi release image with PiKVM (Draft)
+
+Build Minimal or Fatpack on a Pi 5 and collect the checked archive for offline signing. Start with the [bench setup and verified download](pikvm-image-build.md) or go straight to [operator commands](pikvm-image-build.md#routine-operation). See [how the controller covers the manual steps](pikvm-image-build.md#how-this-compares-with-a-manual-release) for the differences in Fatpack creation, boot checks and handoff.
+
 ### Steps to create RaspberryPi images with Packer?
 
 * Make sure you have:
