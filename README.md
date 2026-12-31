@@ -9,7 +9,7 @@ If you have the Nix package manager installed you can use the included flake fil
 
 ### Installation
 
-Use Node.js 20.x or 22 and newer, along with Yarn Classic. You can install Yarn with `npm install --global yarn`.
+Use Node.js 20.19.x or 22.13+ with Yarn Classic. The build loads ES modules from CommonJS. You can install Yarn with `npm install --global yarn`.
 
 ```
 $ yarn

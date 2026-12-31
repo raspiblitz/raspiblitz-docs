@@ -1,0 +1,11 @@
+{
+  "name": "docs-domutils-compat",
+  "version": "4.1.2+docs.1",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "dependencies": {
+    "domhandler": "^6.0.0",
+    "domutils-fixed": "npm:domutils@4.1.2"
+  }
+}

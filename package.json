@@ -18,6 +18,7 @@
     "@docusaurus/preset-classic": "^3.10.2",
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.1.1",
+    "domutils": "file:./compat/domutils",
     "prism-react-renderer": "^2.1.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
@@ -43,14 +44,20 @@
     ]
   },
   "engines": {
-    "node": "^20.0.0 || >=22.0.0"
+    "node": "^20.19.0 || >=22.13.0"
   },
   "overrides": {
     "tinypool": "2.2.0",
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "domutils": "$domutils",
+    "renderkid": {
+      "htmlparser2": "8.0.2"
+    }
   },
   "resolutions": {
     "tinypool": "2.2.0",
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "domutils": "file:./compat/domutils",
+    "**/renderkid/htmlparser2": "8.0.2"
   }
 }
