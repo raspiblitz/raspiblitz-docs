@@ -44,7 +44,7 @@
     ]
   },
   "engines": {
-    "node": "^20.19.0 || >=22.13.0"
+    "node": ">=24"
   },
   "overrides": {
     "tinypool": "2.2.0",
@@ -52,12 +52,20 @@
     "domutils": "$domutils",
     "renderkid": {
       "htmlparser2": "8.0.2"
-    }
+    },
+    "css-what": "8.1.0",
+    "parse5": "8.1.1",
+    "serialize-javascript": "7.1.7",
+    "uuid": "11.1.1"
   },
   "resolutions": {
     "tinypool": "2.2.0",
     "websocket-driver": "0.8.3",
     "domutils": "file:./compat/domutils",
-    "**/renderkid/htmlparser2": "8.0.2"
+    "**/renderkid/htmlparser2": "8.0.2",
+    "css-what": "8.1.0",
+    "parse5": "8.1.1",
+    "serialize-javascript": "7.1.7",
+    "uuid": "11.1.1"
   }
 }
