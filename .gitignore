@@ -1,5 +1,6 @@
 # Dependencies
 /node_modules
+/compat/domutils/node_modules
 
 # Production
 /build
